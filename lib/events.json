@@ -1,0 +1,174 @@
+{
+  "categories": [
+    {
+      "id": "cultural",
+      "name": "Cultural",
+      "icon": "🎭",
+      "description": "Dance, Music, Drama & Art"
+    },
+    {
+      "id": "sci-tech",
+      "name": "Sci-Tech",
+      "icon": "🔬",
+      "description": "Robotics, Hackathons & Workshops"
+    },
+    {
+      "id": "e-conclave",
+      "name": "E-Conclave",
+      "icon": "💼",
+      "description": "Talks, Panels & Networking"
+    },
+    {
+      "id": "informal",
+      "name": "Informal",
+      "icon": "🎮",
+      "description": "Gaming, Memes & Fun"
+    },
+    {
+      "id": "pronite",
+      "name": "Pronite",
+      "icon": "🎤",
+      "description": "Headliner Concerts"
+    }
+  ],
+  "events": [
+    {
+      "id": "robowars",
+      "category": "sci-tech",
+      "name": "RoboWars",
+      "tagline": "Where Steel Meets Strategy",
+      "description": "Build combat robots and battle in the arena. Sparks will fly, circuits will fry, and only the strongest survive. Engineering meets brutality in this high-octane showdown.",
+      "date": "2025-03-16",
+      "time": "10:00 AM",
+      "venue": "Tech Arena, IIT Bhilai",
+      "prizePool": "₹50,000",
+      "teamSize": "3-4 members",
+      "contact": {
+        "name": "Rohan Verma",
+        "phone": "+91 98765 43210",
+        "email": "robowars@meraz.in"
+      },
+      "rules": [
+        "Robot weight: Max 20kg",
+        "Remote controlled only",
+        "No projectile weapons",
+        "Safety protocols mandatory"
+      ],
+      "registrationLink": "/register/robowars"
+    },
+    {
+      "id": "nritya-fusion",
+      "category": "cultural",
+      "name": "Nritya Fusion",
+      "tagline": "Dance Like Fire, Flow Like Metal",
+      "description": "Blend classical Indian dance with contemporary styles. Show us grace forged in tradition, energy powered by passion. Solo and group categories available.",
+      "date": "2025-03-15",
+      "time": "6:00 PM",
+      "venue": "Open Air Theatre",
+      "prizePool": "₹30,000",
+      "teamSize": "Solo or 5-8 members",
+      "contact": {
+        "name": "Priya Sharma",
+        "phone": "+91 98765 43211",
+        "email": "dance@meraz.in"
+      },
+      "rules": [
+        "Performance: 5-8 minutes",
+        "Original choreography required",
+        "Music submission 2 days prior"
+      ],
+      "registrationLink": "/register/nritya-fusion"
+    },
+    {
+      "id": "ai-hackathon",
+      "category": "sci-tech",
+      "name": "Code Forge: AI Edition",
+      "tagline": "48 Hours to Build the Future",
+      "description": "Solve real-world problems using AI/ML. Teams will have access to mentors, APIs, and endless caffeine. Best projects win prizes and startup incubation opportunities.",
+      "date": "2025-03-14",
+      "time": "12:00 PM",
+      "venue": "Innovation Lab",
+      "prizePool": "₹1,00,000",
+      "teamSize": "2-4 members",
+      "contact": {
+        "name": "Arjun Patel",
+        "phone": "+91 98765 43212",
+        "email": "hackathon@meraz.in"
+      },
+      "rules": [
+        "Code must be original",
+        "Open-source tools only",
+        "GitHub repo required"
+      ],
+      "registrationLink": "/register/ai-hackathon"
+    },
+    {
+      "id": "startup-talks",
+      "category": "e-conclave",
+      "name": "Founders' Forge",
+      "tagline": "From Idea to IPO",
+      "description": "Hear from unicorn founders, VCs, and industry leaders. Panel discussions on tech entrepreneurship, funding, and scaling startups in India.",
+      "date": "2025-03-15",
+      "time": "2:00 PM",
+      "venue": "Auditorium",
+      "prizePool": "Free Entry",
+      "teamSize": "Open to all",
+      "contact": {
+        "name": "Sneha Gupta",
+        "phone": "+91 98765 43213",
+        "email": "talks@meraz.in"
+      },
+      "rules": [
+        "Pre-registration required",
+        "Q&A session included"
+      ],
+      "registrationLink": "/register/startup-talks"
+    },
+    {
+      "id": "meme-wars",
+      "category": "informal",
+      "name": "Meme Wars",
+      "tagline": "The Dankest Arena",
+      "description": "Create memes on given themes. Live judging, audience voting, and instant viral fame. Warning: Cringe levels may exceed safety limits.",
+      "date": "2025-03-16",
+      "time": "4:00 PM",
+      "venue": "Student Activity Center",
+      "prizePool": "₹10,000 + Merch",
+      "teamSize": "Solo",
+      "contact": {
+        "name": "Karan Singh",
+        "phone": "+91 98765 43214",
+        "email": "memes@meraz.in"
+      },
+      "rules": [
+        "Original content only",
+        "No offensive material",
+        "SFW submissions"
+      ],
+      "registrationLink": "/register/meme-wars"
+    },
+    {
+      "id": "pronite-edm",
+      "category": "pronite",
+      "name": "Electroforge Night",
+      "tagline": "feat. KSHMR",
+      "description": "The main stage lights up with KSHMR's explosive EDM set. Lasers, pyrotechnics, and bass drops that'll shake the campus. This is where the festival peaks.",
+      "date": "2025-03-17",
+      "time": "8:00 PM",
+      "venue": "Main Stage",
+      "prizePool": "Concert Entry",
+      "teamSize": "Open to all",
+      "contact": {
+        "name": "Festival HQ",
+        "phone": "+91 98765 43215",
+        "email": "pronite@meraz.in"
+      },
+      "rules": [
+        "Tickets required",
+        "Age 16+",
+        "No outside food/drinks"
+      ],
+      "registrationLink": "/register/pronite"
+    }
+  ]
+}
